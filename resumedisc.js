@@ -1,35 +1,40 @@
 /* ========= EDIT YOUR CONTENT HERE ========= */
-const NAME = "A Evanson";
+const NAME = "Akira Evanson";
+
 /* track = [title, detail, date] */
 const ALBUMS = [
- {tab:"Education", color:"#0b74c9,#5ce0e6", title:"Education, The Album!", by:"NC State University", years:"2020–2024", tracks:[
-  ["Your degree and major","Add your concentration or minor","2020–2024"],["Relevant coursework","List three or four classes",""],["Honors and activities","Dean's list, clubs, awards",""]]},
- {tab:"Experience", color:"#1d8f4e,#c4ee4a", title:"Experience, Greatest Hits", by:"Your employers", years:"Add years", tracks:[
-  ["Job title, Company","What you did and what changed because of it","Start–end"],["Job title, Company","One result with a number in it","Start–end"],["Volunteer or campus role","Your responsibility","Start–end"]]},
- {tab:"Projects", color:"#6a3fc4,#4fc3f7", title:"Projects, The Remixes", by:NAME, years:"Add years", tracks:[
-  ["Project one","The problem, your part, the tools",""],["Project two","The problem, your part, the tools",""],["Project three","The problem, your part, the tools",""]]},
- {tab:"Portfolio", color:"#e0662b,#ffd34d", title:"Portfolio, Live Sessions", by:NAME, years:"Add years", tracks:[
-  ["Featured piece","Describe it and add a link",""],["Design work","Mockups or case study",""],["Writing or demo","Talk, article or video",""]]}
+ {tab:"Education", color:"#0b74c9,#5ce0e6", title:"Education, The Album!", by:"Elizabeth City State University", years:"2023–2027", tracks:[
+  ["Bachelor of Science in Computer Science","Information Technology","2023–2027"],["Relevant coursework","Software Design and Methodology, Operating Systems, Computer Architecture",""],["Activities","ECSU Esports, True Colors",""]]},
+ {tab:"Experience", color:"#1d8f4e,#c4ee4a", title:"Experience, Greatest Hits", by:"Employment Inc", years:"2023-2027", tracks:[
+  ["Store Associate, ECSU Campus Bookstore","Frequently conversed with customers to help and cater to their needs","Dec 2023-Jan 2024"],["Team Member, Pizza Hut","Collaborated with 10 team members to maintain smooth kitchen operations","Jun 2025-Apr 2026"],["Deli Associate, Food Lion","Demonstrated strong time management by handling multiple meal preparation processessimultaneously","Jun 2026-Current"]]},
+ {tab:"Projects", color:"#6a3fc4,#4fc3f7", title:"Projects, The Remixes", by:"Akira Evanson", years:"2026-2027", tracks:[
+  ["QuizGarden","Collection of simple studying tools in a fun, engaging format, Contributions: Website Development, Design and Quiz Generation, Languages: HTML, CSS, Javascript and Gemini API",""],["Resume","How do you make a resume interesting?, Contributions: Website Development and Design, Languages: HTML, CSS and JavaScript",""]]},
+ {tab:"Portfolio", color:"#e0662b,#ffd34d", title:"Portfolio, Live Sessions", by:"Akira Evanson", years:"2026-2027", tracks:[
+  ["Featured piece","QuizGarden is an All-In-One study companion that groups all your favourite apps and necessities into one, simple to use website with a gardening theme",""],["Design work","Figma Design of a trading app for ECSU students",""],["Writing or demo","Research Paper on How AI can be used within Finance, Accounting and Data Science",""]]}
 ];
+
 const SKILLS = [
  {name:"Languages", art:"code", tracks:["Python","JavaScript","HTML and CSS"]},
  {name:"Tools", art:"tools", tracks:["Git and GitHub","VS Code","Add your tools"]},
  {name:"Design", art:"design", tracks:["UI and UX design","Figma","Accessibility"]},
  {name:"Teamwork", art:"team", tracks:["Communication","Leadership","Problem solving"]}
 ];
+
 /* image: optional data: URI or relative file path */
 const REPOS = [
- {name:"repo-one", about:"Short description of this project.", url:"", image:""},
- {name:"repo-two", about:"Short description of this project.", url:"", image:""},
- {name:"repo-three", about:"Short description of this project.", url:"", image:""}
+ {name:"QuizGarden", about:"Short description of this project.", url:"https://github.com/akiraevanson/quizgarden", image:"Assets/quizgarden.png"},
+ {name:"Resume", about:"Short description of this project.", url:"https://github.com/akiraevanson/akiraevanson.github.io", image:"Assets/resume.png"},
+ {name:"Personal Projects", about:"Short description of this project.", url:"https://github.com/akiraevanson/Personal-Projects", image:""}
 ];
+
 const LINKS = [
- {label:"GitHub", glyph:"&lt;/&gt;", c:"#2b3a48", url:""},
- {label:"LinkedIn", glyph:"in", c:"#0a73b7", url:""},
- {label:"Email", glyph:"✉", c:"#e08a1e", url:""},
- {label:"Website", glyph:"◎", c:"#35a04a", url:""}
+ {label:"GitHub", glyph:"&lt;/&gt;", c:"#2b3a48", url:"https://github.com/akiraevanson"},
+ {label:"LinkedIn", glyph:"in", c:"#0a73b7", url:"https://linkedin.com/in/akira-e-6605a2248/"},
+ {label:"Email", glyph:"✉", c:"#e08a1e", url:"mailto:akiraevanson@gmail.com"},
+ {label:"Website", glyph:"◎", c:"#35a04a", url:"https://akiraevanson.github.io"}
 ];
 /* ========================================== */
+
 const $=id=>document.getElementById(id);
 document.title="Resume - "+NAME;
 $("h1name").textContent="Resume of "+NAME;
@@ -59,12 +64,14 @@ const art={
  tools:['#8a9aa8','#e8f0f5','<g fill="none" stroke="#23445c" stroke-width="5"><circle cx="50" cy="22" r="9" stroke-dasharray="5 2.1"/><circle cx="22" cy="60" r="11" stroke-dasharray="6 2.6"/><circle cx="76" cy="66" r="9" stroke-dasharray="5 2.1"/><path d="M36 82h28"/></g>'],
  design:['#ff5f9e','#ffd34d','<g opacity=".9"><circle cx="50" cy="20" r="12" fill="#2bb8ee"/><circle cx="80" cy="48" r="11" fill="#5bc24a"/><circle cx="22" cy="44" r="10" fill="#7a4fd0"/><path d="M26 76c14-12 30 14 50-4" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>'],
  team:['#0e8f8a','#a6f0c6','<g fill="none" stroke="#fff" stroke-width="4"><circle cx="50" cy="23" r="13"/><circle cx="25" cy="66" r="13"/><circle cx="75" cy="66" r="13"/><path d="M38 80q12 8 24 0M22 46q2-14 13-20M78 46q-2-14-13-20"/></g>']};
-const discSVG=(k,i)=>{const[a,b,g]=art[k];return `<svg class="art" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g${i}" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><circle cx="50" cy="50" r="49" fill="url(#g${i})"/>${g}<path d="M50 50 8 25A49 49 0 0 1 40 2Z" fill="#fff" opacity=".22"/><circle cx="50" cy="50" r="15" fill="#e8f4fc" opacity=".92"/><circle cx="50" cy="50" r="6" fill="#2a7fbd"/></svg>`};
+
+ const discSVG=(k,i)=>{const[a,b,g]=art[k];return `<svg class="art" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g${i}" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><circle cx="50" cy="50" r="49" fill="url(#g${i})"/>${g}<path d="M50 50 8 25A49 49 0 0 1 40 2Z" fill="#fff" opacity=".22"/><circle cx="50" cy="50" r="15" fill="#e8f4fc" opacity=".92"/><circle cx="50" cy="50" r="6" fill="#2a7fbd"/></svg>`};
 $("skills").innerHTML=SKILLS.map((s,i)=>`<button class="skill" role="tab">${discSVG(s.art,i)}<span>${s.name}</span></button>`).join("");
 tabs($("skills"),SKILLS,s=>{$("skillList").innerHTML=`<ol class="tracks">${s.tracks.map(t=>`<li><strong>${t}</strong></li>`).join("")}</ol>`});
 
 let r=0;
 const hues=["#0b74c9,#8fe6f7","#2f9e44,#d8f56a","#6a3fc4,#ff9ad5"];
+
 function repo(){
  const x=REPOS[r];
  const pic=x.image?`<img class="shot" src="${x.image}" alt="">`:`<svg class="shot" viewBox="0 0 200 112" style="background:linear-gradient(135deg,${hues[r%3]})" aria-hidden="true"><circle cx="100" cy="56" r="34" fill="#fff" opacity=".3"/><text x="100" y="66" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">&lt;/&gt;</text></svg>`;
@@ -72,6 +79,7 @@ function repo(){
  x.url?$("open").href=x.url:$("open").removeAttribute("href");
  $("open").tabIndex=0;
 }
+
 const step=d=>{r=(r+d+REPOS.length)%REPOS.length;repo()};
 $("back").onclick=()=>step(-1);$("next").onclick=()=>step(1);
 $("open").onclick=()=>{if(!REPOS[r].url)toast("Add this repo's link in the REPOS list.")};
@@ -129,11 +137,13 @@ function play() {
  intro.hidden=false;intro.classList.remove("go");disc.style.transform="";$("skip").hidden=false;
  $("bannerDisc").style.visibility="hidden";head.classList.add("rolled");
  timers=[setTimeout(()=>{
-  const a=disc.getBoundingClientRect(),b=$("replay").getBoundingClientRect();
+  
+    const a=disc.getBoundingClientRect(),b=$("replay").getBoundingClientRect();
   intro.classList.add("go");$("skip").hidden=true;
   disc.style.transform=`translate(${b.left+b.width/2-a.left-a.width/2}px,${b.top+b.height/2-a.top-a.height/2}px) scale(${b.width/a.width})`;
  },500),setTimeout(end,1200)];
 }
+
 $("skip").onclick=end;$("replay").onclick=play;
 addEventListener("keydown",e=>{if(e.key==="Escape")end()});
 play();
