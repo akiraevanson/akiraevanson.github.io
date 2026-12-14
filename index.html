@@ -1,39 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="Content-Security-Policy" content="frame-src 'self' https://docs.google.com;">
-	<link rel="stylesheet" type="text/css" href="styles.css">
 
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   
-    <title>My Resume</title>
-  
-    <link rel="shortcut icon" type="image/x-icon" href="FileIcon.png">
+  <title>Resume Disc</title>
 
-  </head>
-  
-  <body>
-  
-	<div class="textbox">
-		<h3 class="gradient-text-custom">Akira Evanson's Resume</h3>
-		<a class="gradient-text-custom" href="https://github.com/yourwakingnightmar3">Github Profile</a>
-	</div>
-		
-	<div class="iframe-container">
-		<iframe class="iframe-window" id="pdfView" src="" type="application/pdf" title="PDF Viewer">
-			<p>Your browser doesn't support inline PDFs. 
-     			<a href="Akira-Evanson-Resume3.pdf">Click here to download the PDF file.</a>
-			</p>
-		</iframe>
-	</div>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-	<script>
-		const pdfUrl = 'https://github.com/yourwakingnightmar3/yourwakingnightmar3.github.io/blob/17277afac7498ee0e3545c634577a1d95ba54bbc/Akira-Evanson-Resume3(1).pdf?raw=true';
-		const googleViewer = `https://docs.google.com/viewer?embedded=true&url=${encodeURIComponent(pdfUrl)}`;
-		
-		document.getElementById('pdfView').src = googleViewer;
-	</script>
-  </body>
+  <link rel="stylesheet" href="resumedisc.css">
 
+</head>
+
+<body class="intro-playing">
+  <div class="scene" aria-hidden="true">
+    <div class="flare"></div>
+
+    <i class="bubble" style="width:90px;height:90px;left:3%;top:46%"></i>
+    <i class="bubble" style="width:46px;height:46px;left:9%;top:68%;animation-delay:-4s"></i>
+    <i class="bubble" style="width:130px;height:130px;right:2%;top:30%;animation-delay:-7s"></i>
+    <i class="bubble" style="width:34px;height:34px;right:12%;top:74%;animation-delay:-2s"></i>
+
+    <svg viewBox="0 0 1200 300" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+          <stop stop-color="#b5ea57"/>
+          <stop offset="1" stop-color="#2f8f2b"/>
+        </linearGradient>
+        <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+          <stop stop-color="#7fd04a"/>
+          <stop offset="1" stop-color="#1c7427"/>
+        </linearGradient>  
+      </defs>
+
+      <path fill="url(#h2)" opacity=".8" d="M0 150C200 40 420 60 640 160S1050 70 1200 90V300H0Z"/>
+      <path fill="url(#h1)" d="M0 230C260 120 520 260 760 200S1080 150 1200 200V300H0Z"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <h1 id="h1name"></h1>
+      <button class="d" id="replay" aria-label="Replay intro">
+        <div class="disc spin" id="bannerDisc" style="--s:104px"></div>
+      </button>
+      
+      <div class="shellwrap">
+        <div class="lcdshell">
+      
+          <div class="lcd" aria-hidden="true">
+            <div class="track" id="marquee"></div>
+          </div>
+        </div>
+        
+        <button class="pp" id="pause" aria-label="Pause scrolling">❚❚</button>
+      </div>
+    </header>
+  
+ 
+
+    <main>
+      <section class="glass panel" aria-labelledby="shelfh">
+        <div class="bar">
+          <h2 id="shelfh">Pick an album</h2>
+          <label>Show 
+            <select id="view">
+              <option value="albums">Resume albums</option>
+              <option value="skills">Skill discs</option>
+              <option value="repos" id="repoOpt">Repo player</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="view" id="vAlbums">
+        
+          <div class="rack" id="rack" role="tablist" aria-label="Resume sections"></div>
+        
+          <div class="liner" id="liner" role="tabpanel" tabindex="0" aria-live="polite"></div>
+        </div>
+
+        <div class="view" id="vSkills" hidden>
+          <div class="skills" id="skills" role="tablist" aria-label="Skill discs"></div>
+          
+          <div class="liner" id="skillList" role="tabpanel" tabindex="0" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <aside class="player" aria-label="Repository player">
+        <h2>Choose a repo</h2>
+        
+        <div class="screen" id="screen" aria-live="polite"></div>
+        
+        <div class="wheel">
+          <button class="back" id="back" aria-label="Previous repo">⏮ Back</button>
+          <a class="open" id="open" target="_blank" rel="noopener">Open</a>
+          <button class="next" id="next" aria-label="Next repo">Next ⏭</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <nav class="dock glass" aria-label="Social links" id="dock"></nav>
+  <div id="toast" role="status"></div>
+
+  <div id="intro" hidden>
+    <div id="introDisc">
+      <div class="disc spin" style="--s:min(260px,60vw)"></div>
+    </div>
+    
+    <button id="skip">Skip intro</button>
+  </div>
+
+  <script src="resumedisc.js"></script>
+    
+</body>
 </html>
