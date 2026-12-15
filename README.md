@@ -1,4 +1,8 @@
-# Resume
-My interactive resume and main page for accessing all links, projects and experience I have gained over the years.
+Must be updated with Resume Information.
+-About Me
+-Education
+-Experience
+-Projects
+-Skills
 
-Best viewed on PC.
+Resume button currently links to resume within repository code.
