@@ -31,7 +31,7 @@ const LINKS = [
  {label:"GitHub", glyph:"&lt;/&gt;", c:"#2b3a48", url:"https://github.com/akiraevanson"},
  {label:"LinkedIn", glyph:"in", c:"#0a73b7", url:"https://linkedin.com/in/akira-e-6605a2248/"},
  {label:"Email", glyph:"✉", c:"#e08a1e", url:"mailto:akiraevanson@gmail.com"},
- {label:"Website", glyph:"◎", c:"#35a04a", url:"https://akiraevanson.github.io"}
+ {label:"Resume", glyph:"◎", c:"#35a04a", url:"https://github.com/akiraevanson/akiraevanson.github.io/blob/main/Akira-Evanson-Resume3.pdf"}
 ];
 /* ========================================== */
 
